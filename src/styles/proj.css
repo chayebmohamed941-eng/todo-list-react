@@ -1,0 +1,64 @@
+body {
+    background: #eef2ff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 550px;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.titre {
+    color: #4f46e5;
+    font-size: 28px;
+}
+
+.compteur {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.inputTache {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 12px;
+    margin: 3px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.btnAjouter { background: #4f46e5; }
+.btnAnnuler { background: #64748b; }
+.btnSupprimer { background: #dc2626; }
+.btnModifier { background: #d97706; }
+
+table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+th {
+    background: #eef2ff;
+}
+
+.fini {
+    text-decoration: line-through;
+    color: gray;
+}
